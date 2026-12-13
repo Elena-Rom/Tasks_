@@ -1,4 +1,4 @@
 # Tasks_
-#React + TypeScript + Vite
+# React + TypeScript + Vite
 
 запустить проект npm run dev
